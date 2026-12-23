@@ -10,17 +10,16 @@ embedded Linux and local-first p2p computing.
 **Peer-to-peer self-hosted cloud with effortless custom apps.**
 
 I'm building Spacewave to bring files, conversations, applications, and
-computers into shared multiplayer peer-to-peer Spaces.
+computers into multiplayer peer-to-peer Spaces.
 
 The goal is to bring everything you do on a computer into a single 
 multiplayer world you can share across all your machines and with
 your friends and teammates. Stored anywhere you want, communicating
 over any networking infrastructure of your choice.
 
-[Explore Spacewave][spacewave] · [Browse the source][spacewave-code]
+[Get Spacewave and browse the source][spacewave-code]
 
 [Aperture Robotics]: https://github.com/aperturerobotics
-[spacewave]: https://spacewave.app
 [spacewave-code]: https://github.com/s4wave/spacewave
 
 ## Selected projects
@@ -31,7 +30,6 @@ over any networking infrastructure of your choice.
 - [QuickJS WASI Reactor][quickjs-wasi]: run [QuickJS-NG] in Go and TypeScript through the WASI reactor model.
 - [ocpipe]: SDK for LLM pipelines with [OpenCode] and [Zod].
 - [GoScript][goscript]: compile Go to TypeScript.
-- [Bifrost][bifrost]: configurable peer-to-peer networking for Go and TypeScript.
 - [flex-layout]: interactive drag-and-drop layouts for React.
 - [StaRPC][starpc], [protobuf-go-lite], and [protobuf-es-lite]: lightweight, reflection-free Protobuf and RPC implementations for browsers, WebAssembly, and embedded systems.
 
@@ -44,7 +42,6 @@ over any networking infrastructure of your choice.
 [quickjs-wasi]: https://github.com/aperturerobotics/js-quickjs-wasi-reactor
 [QuickJS-NG]: https://github.com/quickjs-ng/quickjs
 [goscript]: https://github.com/paralin/goscript
-[bifrost]: https://github.com/aperturerobotics/bifrost
 [flex-layout]: https://github.com/aperturerobotics/flex-layout
 [ocpipe]: https://github.com/s4wave/ocpipe
 [OpenCode]: https://github.com/sst/opencode
