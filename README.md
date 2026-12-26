@@ -26,6 +26,27 @@ Spacewave includes [Bifrost][bifrost], my peer-to-peer networking library.
 [spacewave-code]: https://github.com/s4wave/spacewave
 [bifrost]: https://github.com/s4wave/spacewave/tree/master/net
 
+## Hyperline and Modlock
+
+**Custom games for Deadlock, played with your friends.**
+
+I'm building [Hyperline][hyperline.gg] with Dan "ddk" Kapadia to bring
+community-made game modes and training to [Deadlock]. Sign in with Steam, open
+a lobby, and play Freestyle movement routes, Ability Draft, Prop Hunt, or
+Cursed Arena inside the real game. It's free on Windows and Linux.
+
+[Modlock][modlock] is the open-source framework behind it. Write a game mode in
+TypeScript, JavaScript, Luau, Python, or Go, and see your changes in the running
+game each time you save. The game server runs each mod in a WebAssembly
+sandbox. When your mod is ready, publish it to Hyperline for others to play.
+
+[Play on hyperline.gg][hyperline.gg] · [Make a mod][modlock-docs] · [Browse the Modlock source][modlock] · [Join the Discord][hyperline-discord]
+
+[hyperline.gg]: https://hyperline.gg
+[modlock]: https://github.com/paralin/modlock
+[modlock-docs]: https://docs.hyperline.gg
+[hyperline-discord]: https://discord.gg/DCErWrCFvh
+
 ## Selected projects
 
 ### Linux and devices
@@ -50,17 +71,14 @@ Spacewave includes [Bifrost][bifrost], my peer-to-peer networking library.
 
 ### Deadlock
 
-- [Modlock][modlock]: build custom game modes for [Deadlock] in TypeScript, JavaScript, Luau, Python, or Go. Mods run in a WebAssembly sandbox on the game server, and you can publish them to [hyperline.gg].
 - [Modlock Tools][modlock-sdk]: Deadlock tools: Hammer, ModelDoc, and the resource compiler, assembled from Steam depots.
 - [s2replay]: a streaming Source 2 replay parser and analysis library for Deadlock, in Go with an experimental [Blood] version.
 
 [SkiffOS]: https://github.com/skiffos/skiffos
 [arxiv]: https://arxiv.org/pdf/2104.00048
 [CNS Flight Stack]: https://ieeexplore.ieee.org/document/9849131
-[modlock]: https://github.com/paralin/modlock
 [Deadlock]: https://store.steampowered.com/app/1422450/Deadlock/
 [modlock-sdk]: https://github.com/paralin/modlock-sdk
-[hyperline.gg]: https://hyperline.gg
 [s2replay]: https://github.com/paralin/s2replay
 [Blood]: https://github.com/anomalyco/blood
 [tla-skill]: https://github.com/paralin/tla-skill
