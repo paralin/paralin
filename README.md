@@ -40,12 +40,21 @@ TypeScript, JavaScript, Luau, Python, or Go, and see your changes in the running
 game each time you save. The game server runs each mod in a WebAssembly
 sandbox. When your mod is ready, publish it to Hyperline for others to play.
 
+Related projects:
+
+- [Modlock Tools][modlock-sdk]: Deadlock tools: Hammer, ModelDoc, and the resource compiler, assembled from Steam depots.
+- [s2replay]: a streaming Source 2 replay parser and analysis library for Deadlock, in Go with an experimental [Blood] version.
+
 [Play on hyperline.gg][hyperline.gg] · [Make a mod][modlock-docs] · [Browse the Modlock source][modlock] · [Join the Discord][hyperline-discord]
 
 [hyperline.gg]: https://hyperline.gg
 [modlock]: https://github.com/paralin/modlock
 [modlock-docs]: https://docs.hyperline.gg
 [hyperline-discord]: https://discord.gg/DCErWrCFvh
+[Deadlock]: https://store.steampowered.com/app/1422450/Deadlock/
+[modlock-sdk]: https://github.com/paralin/modlock-sdk
+[s2replay]: https://github.com/paralin/s2replay
+[Blood]: https://github.com/anomalyco/blood
 
 ## Selected projects
 
@@ -63,24 +72,11 @@ sandbox. When your mod is ready, publish it to Hyperline for others to play.
 ### Networking and RPC
 
 - [StaRPC][starpc], [protobuf-go-lite], and [protobuf-es-lite]: lightweight, reflection-free Protobuf and RPC implementations for browsers, WebAssembly, and embedded systems.
-
-### AI and agents
-
-- [ocpipe]: SDK for LLM pipelines with [OpenCode] and [Zod].
 - [tla-skill]: an agent skill for modeling a program in TLA+ beside its code and checking the specs on every build.
-
-### Deadlock
-
-- [Modlock Tools][modlock-sdk]: Deadlock tools: Hammer, ModelDoc, and the resource compiler, assembled from Steam depots.
-- [s2replay]: a streaming Source 2 replay parser and analysis library for Deadlock, in Go with an experimental [Blood] version.
 
 [SkiffOS]: https://github.com/skiffos/skiffos
 [arxiv]: https://arxiv.org/pdf/2104.00048
 [CNS Flight Stack]: https://ieeexplore.ieee.org/document/9849131
-[Deadlock]: https://store.steampowered.com/app/1422450/Deadlock/
-[modlock-sdk]: https://github.com/paralin/modlock-sdk
-[s2replay]: https://github.com/paralin/s2replay
-[Blood]: https://github.com/anomalyco/blood
 [tla-skill]: https://github.com/paralin/tla-skill
 [IsoJS]: https://github.com/aperturerobotics/IsoJS
 [quickjs-wasi]: https://github.com/aperturerobotics/js-quickjs-wasi-reactor
@@ -89,9 +85,6 @@ sandbox. When your mod is ready, publish it to Hyperline for others to play.
 [goscript]: https://github.com/s4wave/goscript
 [flex-layout]: https://github.com/aperturerobotics/flex-layout
 [Caplin FlexLayout]: https://github.com/caplin/FlexLayout
-[ocpipe]: https://github.com/s4wave/ocpipe
-[OpenCode]: https://github.com/anomalyco/opencode
-[Zod]: https://zod.dev
 [protobuf-es-lite]: https://github.com/aperturerobotics/protobuf-es-lite
 [protobuf-go-lite]: https://github.com/aperturerobotics/protobuf-go-lite
 [starpc]: https://github.com/aperturerobotics/starpc
