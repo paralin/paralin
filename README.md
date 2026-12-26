@@ -1,7 +1,8 @@
 # Hi, I'm Christian Stewart
 
 I'm the founder of [Aperture Robotics]. I build open-source software for
-embedded Linux and local-first p2p computing.
+embedded Linux and local-first p2p computing, developer tools for Go and
+TypeScript, and modding tools for [Deadlock].
 
 [LinkedIn](https://linkedin.com/in/paralin) · [X](https://twitter.com/paralinq) · [Stack Overflow](https://stackoverflow.com/users/431369/christian-stewart) · [Instagram](https://instagram.com/paralinq/) · [SkiffOS Discord](https://discord.gg/EKVkdVmvwT)
 
@@ -17,21 +18,41 @@ multiplayer world you can share across all your machines and with
 your friends and teammates. Stored anywhere you want, communicating
 over any networking infrastructure of your choice.
 
+Spacewave includes [Bifrost][bifrost], my peer-to-peer networking library.
+
 [Get Spacewave and browse the source][spacewave-code]
 
 [Aperture Robotics]: https://github.com/aperturerobotics
 [spacewave-code]: https://github.com/s4wave/spacewave
+[bifrost]: https://github.com/s4wave/spacewave/tree/master/net
 
 ## Selected projects
 
+### Linux and devices
+
 - [SkiffOS]: a lightweight Linux distribution for running containers across different hardware, including Raspberry Pi and other single-board computers. Read the [paper][arxiv] and its use in the [CNS Flight Stack].
-- [Modlock][modlock]: a C++23 modding framework for [Deadlock] for game servers and clients.
-- [Modlock Tools][modlock-sdk]: Deadlock tools: Hammer, ModelDoc, and the resource compiler, assembled from Steam depots.
-- [QuickJS WASI Reactor][quickjs-wasi]: run [QuickJS-NG] in Go and TypeScript through the WASI reactor model.
-- [ocpipe]: SDK for LLM pipelines with [OpenCode] and [Zod].
+
+### Go, TypeScript and WebAssembly
+
 - [GoScript][goscript]: compile Go to TypeScript.
-- [flex-layout]: interactive drag-and-drop layouts for React.
+- [IsoJS]: run untrusted JavaScript in pure Go, in isolates you can pause, serialize, and resume on another machine.
+- QuickJS WASI Reactor: run [QuickJS-NG] in [Go][quickjs-wasi-go] and [TypeScript][quickjs-wasi] through the WASI reactor model.
+- [flex-layout]: interactive drag-and-drop layouts for React, forked from [Caplin FlexLayout].
+
+### Networking and RPC
+
 - [StaRPC][starpc], [protobuf-go-lite], and [protobuf-es-lite]: lightweight, reflection-free Protobuf and RPC implementations for browsers, WebAssembly, and embedded systems.
+
+### AI and agents
+
+- [ocpipe]: SDK for LLM pipelines with [OpenCode] and [Zod].
+- [tla-skill]: an agent skill for modeling a program in TLA+ beside its code and checking the specs on every build.
+
+### Deadlock
+
+- [Modlock][modlock]: build custom game modes for [Deadlock] in TypeScript, JavaScript, Luau, Python, or Go. Mods run in a WebAssembly sandbox on the game server, and you can publish them to [hyperline.gg].
+- [Modlock Tools][modlock-sdk]: Deadlock tools: Hammer, ModelDoc, and the resource compiler, assembled from Steam depots.
+- [s2replay]: a streaming Source 2 replay parser and analysis library for Deadlock, in Go with an experimental [Blood] version.
 
 [SkiffOS]: https://github.com/skiffos/skiffos
 [arxiv]: https://arxiv.org/pdf/2104.00048
@@ -39,12 +60,19 @@ over any networking infrastructure of your choice.
 [modlock]: https://github.com/paralin/modlock
 [Deadlock]: https://store.steampowered.com/app/1422450/Deadlock/
 [modlock-sdk]: https://github.com/paralin/modlock-sdk
+[hyperline.gg]: https://hyperline.gg
+[s2replay]: https://github.com/paralin/s2replay
+[Blood]: https://github.com/anomalyco/blood
+[tla-skill]: https://github.com/paralin/tla-skill
+[IsoJS]: https://github.com/aperturerobotics/IsoJS
 [quickjs-wasi]: https://github.com/aperturerobotics/js-quickjs-wasi-reactor
+[quickjs-wasi-go]: https://github.com/aperturerobotics/go-quickjs-wasi-reactor
 [QuickJS-NG]: https://github.com/quickjs-ng/quickjs
-[goscript]: https://github.com/paralin/goscript
+[goscript]: https://github.com/s4wave/goscript
 [flex-layout]: https://github.com/aperturerobotics/flex-layout
+[Caplin FlexLayout]: https://github.com/caplin/FlexLayout
 [ocpipe]: https://github.com/s4wave/ocpipe
-[OpenCode]: https://github.com/sst/opencode
+[OpenCode]: https://github.com/anomalyco/opencode
 [Zod]: https://zod.dev
 [protobuf-es-lite]: https://github.com/aperturerobotics/protobuf-es-lite
 [protobuf-go-lite]: https://github.com/aperturerobotics/protobuf-go-lite
@@ -64,7 +92,7 @@ robots on the [Mars Helicopter Ingenuity] team. [Read the story][ingenuity-story
 messaging, and the [go-dota2] bot network at [FACEIT]. I also created the FPro
 in-house system, which later became the FACEIT Pro League (FPL).
 
-[contributor]: https://patchwork.ozlabs.org/project/buildroot/list/?state=*&submitter=66856
+[contributor]: https://patchwork.buildroot.org/project/buildroot/list/?state=*&submitter=111
 [Buildroot]: https://buildroot.org
 [ingenuity-story]: https://github.com/readme/featured/nasa-ingenuity-helicopter
 [Mars Helicopter Ingenuity]: https://mars.nasa.gov/technology/helicopter/
@@ -79,7 +107,7 @@ date. The client combines component queries into one session query.
 [D2Moddin] brought Dota 2 custom games to the public in May-June 2014, before
 Valve released Dota 2 Reborn with the Source 2 engine.
 
-[rgraphql]: https://github.com/rgraphql/magellan
+[rgraphql]: https://github.com/rgraphql/rgraphql
 [D2Moddin]: https://www.youtube.com/watch?v=BqJ1Z_uGBVY
 
 <details>
@@ -88,28 +116,60 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 - [AirNet]: gossip based p2p networking
 - [AwesomiumCE3]: rendering a web browser inside CryEngine to textures.
 - [D2Moddin source][d2moddin-code]: the first DOTA 2 custom game modes platform & website.
+- [D2ModdinClient]: the public release of the D2Moddin client.
+- [D2ModdinExpress]: the D2Moddin website in Express and Angular.
+- [D2ModdinLegacy]: the first Meteor version of D2Moddin, replaced by an Angular one.
+- [D2ModdinMeteor]: the Meteor version of D2Moddin.
+- [D2Solo]: Dota 2 ranked 1v1 matchmaking service.
+- [DOTAFetcher]: Dota 2 replay and user profile fetcher.
+- [Dota2LobbyDump]: dumps lobby update events from the Dota 2 game coordinator.
 - [Dota2]: C# implementation of the DOTA2 game coordinator client.
+- [DotaGameConnect]: a test of connecting to a Dota 2 game and moving a character.
+- [EVEXFleet]: real-time management of large fleets in EVE Online.
 - [EagleEye]: an Arma 2 DayZ in-browser map of players & items
 - [EveFleet]: real-time UI for managing EVE Online fleets
 - [EveWaitlist]: real-time UI for managing EVE Online incursions
 - [Hackatron]: connect teams with questions at Hackathons.
 - [LivingPlanet]: hackathon project of a beautiful informational site.
+- [PlayLethalLeague]: neural network to play a real-time fighting game.
+- [StateStream]: time-series logging of changes to structured data.
 - [SubGames]: a site for Twitch streamers to host Dota lobbies w/ bots.
+- [WebLeagueServer]: the server behind webleague.
+- [aard-browser]: early work on the "aard" web game.
 - [charlie]: a dynamic networked module loader in C++
+- [d2moddin-invite-template]: the D2Moddin invite page.
+- [d2tool]: a tool to create Dota 2 addons.
+- [deviced]: a daemon that manages Docker containers on a device, designed for Skiff.
 - [diskutil]: Go library to access raw disks on windows
+- [distributed]: a daemon that manages a Docker registry and distributes images.
+- [dota-gridnav]: generates collision and navigation data from Dota 2 navgrids.
+- [dota-replay-app]: Dota 2 replay fetcher.
+- [dota-replay-desktop]: the Dota Replay desktop client.
+- [dota-replay-export]: Dota 2 replay export tool in Go.
+- [dota-replay-spreadsheet]: read and write Dota 2 replay info in a spreadsheet.
 - [evexmap]: a force-directed graph visualization of the EVE Online world.
+- [fuse-historian]: stores the history of live state as a stream of events.
+- [fuse-reporter]: combines state reports from a machine's components into one state tree.
+- [fusecloud-proto]: Protobuf definitions for FuseCloud.
+- [go-artifact]: Go bindings to the Artifact game.
+- [go-indexeddb]: IndexedDB bindings for Go WebAssembly and GopherJS.
 - [go-libp2p-grpc]: GRPC proxying over libp2p.
 - [go-p2pd]: a daemon for libp2p
+- [go-rift-api]: League of Legends Rift API generated for Go.
+- [go-underlords]: Dota Underlords client in Go, similar to go-dota2.
 - [gogame]: cross-platform games written in Go.
 - [grpc-bus]: call GRPC services from the browser over WebSocket.
 - [historian-view-window-js]: remote-state-stream to a browser
+- [historian-view-window]: Go implementation of the historian view window.
+- [hl2sdk-dota]: git mirror of the AlliedModders hl2sdk for Dota.
 - [inca-go]: inca implementation in Go
 - [inca-js]: javascript implementation: [inca-counter-example-js]
 - [inca]: blockchain framework for Proof of Authority
+- [json-mutate]: Go library for generating mutations in JSON.
 - [kvgossip]: gossip key/value store on top of Serf using RSA keys.
 - [matrixserver]: peer-to-peer networking library for C#
+- [meteor-dota2]: Dota 2 API for Meteor.
 - [metric-stream]: stream of time-series data to the browser.
-- [mutate]: Go library for generating mutations in JSON.
 - [netproto]: abstract KCP and quic into a single api in Go
 - [obd-reporter]: report OBD data from cars to Prometheus
 - [objectenc-js]: object encrypt for binary blobs in Js
@@ -121,40 +181,72 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 - [p2p-storageref]: common storage ref to multiple locations
 - [pbobject-js]: js implementation of pbobject
 - [pbobject]: protobuf object wrapper and table decoder
-- [PlayLethalLeague]: neural network to play a real-time fighting game.
-- PlayLLBlaze: openAI gym for Lethal League Blaze
 - [pstream]: packet stream for Go
 - [quic-channel]: prototype of mesh networking with Quic channels
+- [raft-grpc]: a gRPC transport for the Raft protocol in Go.
+- [remote-state-stream]: streams state from a reporter into the browser.
+- [rtl8821au]: RTL8821AU Wi-Fi driver updated for newer Linux kernels.
 - [webleague]: a DOTA 2 in-house league system (for FPL) with bots.
 - [xbee-netdev]: Linux TAP network interface over Xbee radios.
 
 [AirNet]: https://github.com/airnet/airnet/
 [AwesomiumCE3]: https://github.com/paralin/AwesomiumCE3
-[d2moddin-code]: https://github.com/paralin/D2Moddin
+[D2ModdinClient]: https://github.com/paralin/D2ModdinClient
+[D2ModdinExpress]: https://github.com/paralin/D2ModdinExpress
+[D2ModdinLegacy]: https://github.com/paralin/D2ModdinLegacy
+[D2ModdinMeteor]: https://github.com/paralin/D2ModdinMeteor
+[D2Solo]: https://github.com/paralin/D2Solo
+[DOTAFetcher]: https://github.com/paralin/DOTAFetcher
+[Dota2LobbyDump]: https://github.com/paralin/Dota2LobbyDump
 [Dota2]: https://github.com/paralin/Dota2
+[DotaGameConnect]: https://github.com/paralin/DotaGameConnect
+[EVEXFleet]: https://github.com/paralin/EVEXFleet
 [EagleEye]: https://github.com/paralin/eagleeye
 [EveFleet]: https://github.com/paralin/evefleet
 [EveWaitlist]: https://github.com/paralin/evewaitlist
 [Hackatron]: https://github.com/TheWashingtonRedskins/Hackatron
 [LivingPlanet]: https://github.com/TheWashingtonRedskins/LivingPlanet
 [PlayLethalLeague]: https://github.com/paralin/PlayLethalLeague
+[StateStream]: https://github.com/paralin/StateStream
 [SubGames]: https://github.com/paralin/SubGamesWeb
+[WebLeagueServer]: https://github.com/paralin/WebLeagueServer
+[aard-browser]: https://github.com/paralin/aard-browser
 [charlie]: https://github.com/paralin/charlie
+[d2moddin-code]: https://github.com/paralin/D2Moddin
+[d2moddin-invite-template]: https://github.com/paralin/d2moddin-invite-template
+[d2tool]: https://github.com/paralin/d2tool
+[deviced]: https://github.com/paralin/deviced
 [diskutil]: https://github.com/paralin/diskutil
+[distributed]: https://github.com/paralin/distributed
+[dota-gridnav]: https://github.com/paralin/dota-gridnav
+[dota-replay-app]: https://github.com/paralin/dota-replay-app
+[dota-replay-desktop]: https://github.com/paralin/dota-replay-desktop
+[dota-replay-export]: https://github.com/paralin/dota-replay-export
+[dota-replay-spreadsheet]: https://github.com/paralin/dota-replay-spreadsheet
 [evexmap]: https://github.com/paralin/evexmap
+[fuse-historian]: https://github.com/paralin/fuse-historian
+[fuse-reporter]: https://github.com/paralin/fuse-reporter
+[fusecloud-proto]: https://github.com/paralin/fusecloud-proto
+[go-artifact]: https://github.com/paralin/go-artifact
+[go-indexeddb]: https://github.com/paralin/go-indexeddb
 [go-libp2p-grpc]: https://github.com/paralin/go-libp2p-grpc
 [go-p2pd]: https://github.com/paralin/go-p2pd
+[go-rift-api]: https://github.com/paralin/go-rift-api
+[go-underlords]: https://github.com/paralin/go-underlords
 [gogame]: https://github.com/paralin/gogame
 [grpc-bus]: https://github.com/paralin/grpc-bus
 [historian-view-window-js]: https://github.com/paralin/historian-view-window-js
+[historian-view-window]: https://github.com/paralin/historian-view-window
+[hl2sdk-dota]: https://github.com/paralin/hl2sdk-dota
 [inca-counter-example-js]: https://github.com/paralin/inca-counter-example-js
 [inca-go]: https://github.com/paralin/inca-go
 [inca-js]: https://github.com/paralin/inca-js
 [inca]: https://github.com/paralin/inca
+[json-mutate]: https://github.com/paralin/json-mutate
 [kvgossip]: https://github.com/paralin/kvgossip
 [matrixserver]: https://github.com/paralin/matrixserver
+[meteor-dota2]: https://github.com/paralin/meteor-dota2
 [metric-stream]: https://github.com/paralin/metric-stream
-[mutate]: https://github.com/paralin/mutate
 [netproto]: https://github.com/paralin/netproto
 [obd-reporter]: https://github.com/paralin/obd-reporter
 [objectenc-js]: https://github.com/paralin/objectenc-js
@@ -168,6 +260,9 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 [pbobject]: https://github.com/paralin/pbobject
 [pstream]: https://github.com/paralin/pstream
 [quic-channel]: https://github.com/paralin/quic-channel
+[raft-grpc]: https://github.com/paralin/raft-grpc
+[remote-state-stream]: https://github.com/paralin/remote-state-stream
+[rtl8821au]: https://github.com/paralin/rtl8821au
 [webleague]: https://github.com/paralin/webleagueweb
 [xbee-netdev]: https://github.com/paralin/xbee-netdev
 
