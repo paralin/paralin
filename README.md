@@ -189,7 +189,6 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 - [objectsig]: object signatures for binary blobs in Go
 - [objstore-js]: object storage in js
 - [objstore]: object storage in Go
-- [ocpipe]: SDK for LLM pipelines with OpenCode and Zod.
 - [p2p-storageref]: common storage ref to multiple locations
 - [pbobject-js]: js implementation of pbobject
 - [pbobject]: protobuf object wrapper and table decoder
@@ -267,7 +266,6 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 [objectsig]: https://github.com/paralin/objectsig
 [objstore-js]: https://github.com/paralin/objstore-js
 [objstore]: https://github.com/paralin/objstore
-[ocpipe]: https://github.com/paralin/ocpipe
 [p2p-storageref]: https://github.com/paralin/p2p-storageref
 [pbobject-js]: https://github.com/paralin/pbobject-js
 [pbobject]: https://github.com/paralin/pbobject
