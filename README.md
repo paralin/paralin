@@ -13,12 +13,10 @@ TypeScript, and modding tools for [Deadlock].
 I'm building Spacewave to bring files, conversations, applications, and
 computers into multiplayer peer-to-peer Spaces.
 
-The goal is to bring everything you do on a computer into a single 
+It brings everything you do on a computer into a single 
 multiplayer world you can share across all your machines and with
 your friends and teammates. Stored anywhere you want, communicating
-over any networking infrastructure of your choice.
-
-Spacewave includes [Bifrost][bifrost], my peer-to-peer networking library.
+over any networking infrastructure.
 
 [Get Spacewave and browse the source][spacewave-code]
 
