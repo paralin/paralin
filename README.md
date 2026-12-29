@@ -42,6 +42,7 @@ Related projects:
 
 - [Modlock Tools][modlock-sdk]: Deadlock tools: Hammer, ModelDoc, and the resource compiler, assembled from Steam depots.
 - [s2replay]: a streaming Source 2 replay parser and analysis library for Deadlock, in Go with an experimental [Blood] version.
+- [go-deadlock]: Deadlock game coordinator client for `go-steam`.
 
 [Play on hyperline.gg][hyperline.gg] · [Make a mod][modlock-docs] · [Browse the Modlock source][modlock] · [Join the Discord][hyperline-discord]
 
@@ -52,9 +53,18 @@ Related projects:
 [Deadlock]: https://store.steampowered.com/app/1422450/Deadlock/
 [modlock-sdk]: https://github.com/paralin/modlock-sdk
 [s2replay]: https://github.com/paralin/s2replay
+[go-deadlock]: https://github.com/paralin/go-deadlock
 [Blood]: https://github.com/anomalyco/blood
 
 ## Selected projects
+
+### Blood
+
+- [BloodJS]: confined JavaScript isolates in pure Blood, rewritten from Psychoscript and [IsoJS].
+- [blood-crypto]: cryptography and TLS 1.3, DTLS 1.2, and QUIC bindings for Blood (libsodium, rustls, BoringSSL, OpenSSL, and Web Crypto).
+- [blood-webrtc]: WebRTC data channels and media in Blood, ported from Pion WebRTC.
+- [blood-cli]: nested-command CLI library for Blood with typed flags and shell completion.
+- [blood.el]: Emacs mode for Blood.
 
 ### Linux and devices
 
@@ -65,27 +75,67 @@ Related projects:
 - [GoScript][goscript]: compile Go to TypeScript.
 - [IsoJS]: run untrusted JavaScript in pure Go, in isolates you can pause, serialize, and resume on another machine.
 - QuickJS WASI Reactor: run [QuickJS-NG] in [Go][quickjs-wasi-go] and [TypeScript][quickjs-wasi] through the WASI reactor model.
+- [go-reactor]: cooperative host harness for Go WASI reactor binaries.
+- [go-protoc-wasi] and [go-protoc-gen-prost]: run `protoc` and `protoc-gen-prost` as WASI reactors in Go under wazero.
+- [go-kvfile]: file format for storing a compressed key/value archive with `O(log N)` lookup.
 - [flex-layout]: interactive drag-and-drop layouts for React, forked from [Caplin FlexLayout].
 
 ### Networking and RPC
 
-- [StaRPC][starpc], [protobuf-go-lite], and [protobuf-es-lite]: lightweight, reflection-free Protobuf and RPC implementations for browsers, WebAssembly, and embedded systems.
-- [tla-skill]: an agent skill for modeling a program in TLA+ beside its code and checking the specs on every build.
+- [StaRPC][starpc], [protobuf-go-lite], and [protobuf-es-lite]: lightweight, reflection-free Protobuf and RPC implementations (with StaRPC across TypeScript, Go, Rust, C++, and Blood) for browsers, WebAssembly, and embedded systems.
+- [cpp-yamux]: C++17 implementation of the yamux stream multiplexer protocol.
+- [tla-skill]: an agent skill for modeling a program in TLA+ beside its code and checking the specs on every build with [tla-ts].
 
+[BloodJS]: https://github.com/aperturerobotics/BloodJS
+[blood-crypto]: https://github.com/s4wave/blood-crypto
+[blood-webrtc]: https://github.com/s4wave/blood-webrtc
+[blood-cli]: https://github.com/aperturerobotics/blood-cli
+[blood.el]: https://github.com/paralin/blood.el
 [SkiffOS]: https://github.com/skiffos/skiffos
 [arxiv]: https://arxiv.org/pdf/2104.00048
 [CNS Flight Stack]: https://ieeexplore.ieee.org/document/9849131
 [tla-skill]: https://github.com/paralin/tla-skill
+[tla-ts]: https://github.com/aperturerobotics/tla-ts
 [IsoJS]: https://github.com/aperturerobotics/IsoJS
 [quickjs-wasi]: https://github.com/aperturerobotics/js-quickjs-wasi-reactor
 [quickjs-wasi-go]: https://github.com/aperturerobotics/go-quickjs-wasi-reactor
 [QuickJS-NG]: https://github.com/quickjs-ng/quickjs
+[go-reactor]: https://github.com/aperturerobotics/go-reactor
+[go-protoc-wasi]: https://github.com/aperturerobotics/go-protoc-wasi
+[go-protoc-gen-prost]: https://github.com/aperturerobotics/go-protoc-gen-prost
+[go-kvfile]: https://github.com/aperturerobotics/go-kvfile
 [goscript]: https://github.com/s4wave/goscript
 [flex-layout]: https://github.com/aperturerobotics/flex-layout
 [Caplin FlexLayout]: https://github.com/caplin/FlexLayout
 [protobuf-es-lite]: https://github.com/aperturerobotics/protobuf-es-lite
 [protobuf-go-lite]: https://github.com/aperturerobotics/protobuf-go-lite
 [starpc]: https://github.com/aperturerobotics/starpc
+[cpp-yamux]: https://github.com/aperturerobotics/cpp-yamux
+
+## Forks
+
+### Lite forks
+
+- [prometheus-lite]: slim, product-neutral Prometheus query fork pinned to upstream `v3.14.0`.
+- [go-prometheus-client-lite]: stripped-down `prometheus/client_golang` fork backed by `protobuf-go-lite`.
+- [json-iterator-lite]: reflection-free fork of `json-iterator/go`.
+- [client-go-lite]: `kubernetes/client-go` on `protobuf-go-lite`.
+- [kube-openapi-lite]: `kube-openapi` on `protobuf-go-lite`.
+- [gnostic-models-lite]: `gnostic-models` on `protobuf-go-lite`.
+
+### Feature forks
+
+- [s4wave/blood][s4wave-blood]: fork of the Blood programming language.
+- [deadlock-dolly]: camera-path editor for local Deadlock replays.
+
+[prometheus-lite]: https://github.com/aperturerobotics/prometheus-lite
+[go-prometheus-client-lite]: https://github.com/aperturerobotics/go-prometheus-client-lite
+[json-iterator-lite]: https://github.com/aperturerobotics/json-iterator-lite
+[client-go-lite]: https://github.com/aperturerobotics/client-go-lite
+[kube-openapi-lite]: https://github.com/aperturerobotics/kube-openapi-lite
+[gnostic-models-lite]: https://github.com/aperturerobotics/gnostic-models-lite
+[s4wave-blood]: https://github.com/s4wave/blood
+[deadlock-dolly]: https://github.com/paralin/deadlock-dolly
 
 ## Background
 
@@ -145,6 +195,7 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 - [SubGames]: a site for Twitch streamers to host Dota lobbies w/ bots.
 - [WebLeagueServer]: the server behind webleague.
 - [aard-browser]: early work on the "aard" web game.
+- [bloodshot]: a code-first film studio written in Blood (fork).
 - [charlie]: a dynamic networked module loader in C++
 - [d2moddin-invite-template]: the D2Moddin invite page.
 - [d2tool]: a tool to create Dota 2 addons.
@@ -161,16 +212,20 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 - [fuse-reporter]: combines state reports from a machine's components into one state tree.
 - [fusecloud-proto]: Protobuf definitions for FuseCloud.
 - [go-artifact]: Go bindings to the Artifact game.
+- [go-brotli-decoder]: pure Go Brotli decoder (decoder-only fork).
 - [go-indexeddb]: IndexedDB bindings for Go WebAssembly and GopherJS.
 - [go-libp2p-grpc]: GRPC proxying over libp2p.
 - [go-p2pd]: a daemon for libp2p
 - [go-rift-api]: League of Legends Rift API generated for Go.
 - [go-underlords]: Dota Underlords client in Go, similar to go-dota2.
+- [go-websocket]: minimal Go WebSocket fork without `net/http` for smaller WebAssembly builds.
+- [go-winjob]: maintenance fork of Go bindings for Windows Job Objects.
 - [gogame]: cross-platform games written in Go.
 - [grpc-bus]: call GRPC services from the browser over WebSocket.
 - [historian-view-window-js]: remote-state-stream to a browser
 - [historian-view-window]: Go implementation of the historian view window.
 - [hl2sdk-dota]: git mirror of the AlliedModders hl2sdk for Dota.
+- [hyperline-nix]: Nix flakes for Hyperline.
 - [inca-go]: inca implementation in Go
 - [inca-js]: javascript implementation: [inca-counter-example-js]
 - [inca]: blockchain framework for Proof of Authority
@@ -195,6 +250,10 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 - [raft-grpc]: a gRPC transport for the Raft protocol in Go.
 - [remote-state-stream]: streams state from a reporter into the browser.
 - [rtl8821au]: RTL8821AU Wi-Fi driver updated for newer Linux kernels.
+- [scratchbuild]: build minimal Docker images from scratch for cross-architecture support.
+- [scriptc]: TypeScript-to-native compiler (fork).
+- [sendgmailapi]: `git send-email` using the Gmail API.
+- [sqlite-wasm]: bare-bones SQLite Wasm fork for minimal binary size.
 - [webleague]: a DOTA 2 in-house league system (for FPL) with bots.
 - [xbee-netdev]: Linux TAP network interface over Xbee radios.
 
@@ -220,6 +279,7 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 [SubGames]: https://github.com/paralin/SubGamesWeb
 [WebLeagueServer]: https://github.com/paralin/WebLeagueServer
 [aard-browser]: https://github.com/paralin/aard-browser
+[bloodshot]: https://github.com/paralin/bloodshot
 [charlie]: https://github.com/paralin/charlie
 [d2moddin-code]: https://github.com/paralin/D2Moddin
 [d2moddin-invite-template]: https://github.com/paralin/d2moddin-invite-template
@@ -237,16 +297,20 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 [fuse-reporter]: https://github.com/paralin/fuse-reporter
 [fusecloud-proto]: https://github.com/paralin/fusecloud-proto
 [go-artifact]: https://github.com/paralin/go-artifact
+[go-brotli-decoder]: https://github.com/aperturerobotics/go-brotli-decoder
 [go-indexeddb]: https://github.com/paralin/go-indexeddb
 [go-libp2p-grpc]: https://github.com/paralin/go-libp2p-grpc
 [go-p2pd]: https://github.com/paralin/go-p2pd
 [go-rift-api]: https://github.com/paralin/go-rift-api
 [go-underlords]: https://github.com/paralin/go-underlords
+[go-websocket]: https://github.com/aperturerobotics/go-websocket
+[go-winjob]: https://github.com/aperturerobotics/go-winjob
 [gogame]: https://github.com/paralin/gogame
 [grpc-bus]: https://github.com/paralin/grpc-bus
 [historian-view-window-js]: https://github.com/paralin/historian-view-window-js
 [historian-view-window]: https://github.com/paralin/historian-view-window
 [hl2sdk-dota]: https://github.com/paralin/hl2sdk-dota
+[hyperline-nix]: https://github.com/paralin/hyperline-nix
 [inca-counter-example-js]: https://github.com/paralin/inca-counter-example-js
 [inca-go]: https://github.com/paralin/inca-go
 [inca-js]: https://github.com/paralin/inca-js
@@ -272,6 +336,10 @@ Valve released Dota 2 Reborn with the Source 2 engine.
 [raft-grpc]: https://github.com/paralin/raft-grpc
 [remote-state-stream]: https://github.com/paralin/remote-state-stream
 [rtl8821au]: https://github.com/paralin/rtl8821au
+[scratchbuild]: https://github.com/paralin/scratchbuild
+[scriptc]: https://github.com/paralin/scriptc
+[sendgmailapi]: https://github.com/paralin/sendgmailapi
+[sqlite-wasm]: https://github.com/aperturerobotics/sqlite-wasm
 [webleague]: https://github.com/paralin/webleagueweb
 [xbee-netdev]: https://github.com/paralin/xbee-netdev
 
