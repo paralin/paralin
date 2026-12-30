@@ -86,7 +86,7 @@ Related projects:
 - [cpp-yamux]: C++17 implementation of the yamux stream multiplexer protocol.
 - [tla-skill]: an agent skill for modeling a program in TLA+ beside its code and checking the specs on every build with [tla-ts].
 
-[BloodJS]: https://github.com/aperturerobotics/BloodJS
+[BloodJS]: https://github.com/s4wave/BloodJS
 [blood-crypto]: https://github.com/s4wave/blood-crypto
 [blood-webrtc]: https://github.com/s4wave/blood-webrtc
 [blood-cli]: https://github.com/aperturerobotics/blood-cli
@@ -96,7 +96,7 @@ Related projects:
 [CNS Flight Stack]: https://ieeexplore.ieee.org/document/9849131
 [tla-skill]: https://github.com/paralin/tla-skill
 [tla-ts]: https://github.com/aperturerobotics/tla-ts
-[IsoJS]: https://github.com/aperturerobotics/IsoJS
+[IsoJS]: https://github.com/s4wave/IsoJS
 [quickjs-wasi]: https://github.com/aperturerobotics/js-quickjs-wasi-reactor
 [quickjs-wasi-go]: https://github.com/aperturerobotics/go-quickjs-wasi-reactor
 [QuickJS-NG]: https://github.com/quickjs-ng/quickjs
